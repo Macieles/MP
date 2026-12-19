@@ -1,8 +1,8 @@
 #MPPEL
 #EXTM3U  
-#EXTINF:-1 tvg-id="Clayface" tvg-logo="https://www.cinecalidad.my/wp-content/uploads/2026/12/clayface-2026-4k.jpg"  group-title="Peliculas",Clayface
+#EXTINF:-1 tvg-id="Clayface" tvg-logo="https://www.cinecalidad.my/wp-content/uploads/2026/12/clayface-2026-4k.jpg" Format="MKV" Audio="Latino" group-title="Movies",Clayface
 https://morencius.com/stream/MI0WWJh3ZcugXHptmjsPUw/hjkrhuihghfvu/1797215737/43694775/master.m3u8
 
-#EXTINF:-1 tvg-id="Rivales en la nieve" tvg-logo=https://www.cinecalidad.my/wp-content/uploads/2026/12/clashing-through-the-snow-2026.jpg" group-title="Peliculas",Rivales en la nieve
+#EXTINF:-1 tvg-id="Rivales en la nieve" tvg-logo=https://www.cinecalidad.my/wp-content/uploads/2026/12/clashing-through-the-snow-2026.jpg" Format="MKV" Audio="Latino" group-title="Movies",Rivales en la nieve
 https://edge1-sk-sprintcdn.owphbf24.com/hls2/02/12695/0h20at9tq16i_x/master.m3u8?t=HoYvhMaxHAL7jKQMUt2mX8vEMtb5x2xaGxKI-rGOZ88&s=1797172208&e=10800&f=63475793&srv=1070&asn=22927&sp=5500&p=0
 
